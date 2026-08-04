@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+mlflow
+langchain
+langchain-community
+chromadb
+sentence-transformers
+ollama
+langgraph
+pydantic
+langchain-ollama
+pypdf
+langchain-huggingface
